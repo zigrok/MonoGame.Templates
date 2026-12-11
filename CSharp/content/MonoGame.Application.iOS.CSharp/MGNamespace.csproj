@@ -2,7 +2,11 @@
   <PropertyGroup>
     <TargetFramework>net10.0-ios</TargetFramework>
     <OutputType>Exe</OutputType>
-    <SupportedOSPlatformVersion>12.2</SupportedOSPlatformVersion>
+    <SupportedOSPlatformVersion>15.0</SupportedOSPlatformVersion>
+    <!-- The iOS 27 SDK requires the UIKit scene lifecycle for apps that ship
+         against it. MonoGame still uses the app-delegate lifecycle, so skip the
+         build-time validation until the templates adopt a scene delegate. -->
+    <ValidateSceneManifest>false</ValidateSceneManifest>
     <CodesignKey>iPhone Developer</CodesignKey>
   </PropertyGroup>
   <ItemGroup>
